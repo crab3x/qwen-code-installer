@@ -1,0 +1,7 @@
+#!/bin/bash
+# Resolve the real script path even when invoked via a symlink.
+SCRIPT_PATH=$(readlink -f "$0")
+CUR_DIR=$(cd "$(dirname "$SCRIPT_PATH")"; pwd)
+
+# Run the bundled CLI from dist
+node "$CUR_DIR/qwen-code/dist/cli.js" "$@"

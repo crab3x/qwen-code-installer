@@ -1,0 +1,33 @@
+# Ignore bundled repo
+qwen-code/
+
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.swp
+*.swo
+
+# Installer output
+/opt/
+
+# npm cache
+.npm/
+
+# Test output
+coverage/
